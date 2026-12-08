@@ -1,0 +1,4 @@
+.hallmark/
+dist/
+*.zip
+*.log
