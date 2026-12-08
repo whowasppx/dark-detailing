@@ -1049,7 +1049,35 @@
   }
 }
 
+/* Scroll reveal (progressive enhancement: visible by default without JS or under reduced motion) */
+.has-reveal [data-reveal] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition:
+    opacity 540ms var(--ease-out) var(--reveal-delay, 0ms),
+    transform 580ms var(--ease-out) var(--reveal-delay, 0ms);
+}
+
+.has-reveal [data-reveal="media"] {
+  transform: translateY(14px) scale(0.985);
+}
+
+.has-reveal [data-reveal="figure"] {
+  transform: translateY(24px);
+  transition-duration: 640ms, 680ms;
+}
+
+.has-reveal [data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .has-reveal [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
   .hero__media,
   .hero__ledge {
     animation: none;
