@@ -22,9 +22,9 @@
   --color-photo-ring: oklch(95% 0.01 75 / 0.09);
   --heat-0: oklch(12% 0.012 22); --heat-1: oklch(22% 0.07 20); --heat-2: oklch(38% 0.16 18); --heat-3: oklch(54% 0.21 18);
   --heat-4: oklch(68% 0.19 28); --heat-5: oklch(82% 0.14 55); --heat-6: oklch(96% 0.04 80);
-  /* Cormorant Garamond carries Kiln's high-contrast serif voice with native Cyrillic; Geist provides Cyrillic body */
+  /* Cormorant Garamond carries Kiln's high-contrast serif voice with native Cyrillic; Golos Text provides Cyrillic body */
   --font-display: "Cormorant Garamond", Georgia, serif;
-  --font-body: "Geist", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Golos Text", ui-sans-serif, system-ui, sans-serif;
   --radius-card: 28px; --radius-well: 16px; --radius-pill: 999px; --rule-hair: 1px;
   --shadow-card: 0 40px 80px -30px oklch(6% 0.01 22 / 0.55);
   --tracking-display: -0.02em; --display-weight: 500;
